@@ -1,0 +1,21 @@
+div{
+    text-align:center;
+        font-weight:500;
+
+}
+h1{
+    text-align:center;
+    text-decoration: underline  ;
+    font-size: 50px ;
+    font-family: 'Playfair Display', serif ;
+
+}
+
+input{
+    width: 10%;
+    background-color: rgb(255, 231, 196);
+    
+}
+button{
+    background-color: rgb(160, 186, 195);
+}

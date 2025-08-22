@@ -1,0 +1,26 @@
+header{ background-color:transparent}
+header{color:rgba(74, 42, 142, 0.808)}
+
+h1{color:rgb(62, 8, 18)}
+*{background-color:rgb(154, 160, 160);
+
+}
+h3{color:brown}
+h3{background-color:rgb(188, 188, 188)}
+
+div{background-color:rgb(188, 188, 188);
+     /* border : 1px solid black ;
+     border-radius: 5px; */
+}
+#img{background-color:rgb(188, 188, 188)}
+a{
+    background-color:transparent ;
+    font-weight: 300;
+    text-decoration: antiquewhite;
+    
+    
+}
+body{
+    background-image: url("background_image.jpg");
+    background-size: cover;
+}

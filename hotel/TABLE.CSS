@@ -1,0 +1,29 @@
+H1{
+    text-align:center;
+    font-size: 50px;
+    font-family:calibri;
+    color:rgb(0, 0, 0);
+    text-decoration : underline ;
+}
+div{
+    text-align: center;
+    font-size:20px;
+}
+
+button{
+    background-color: rgb(161, 161, 174);
+    
+}
+input{
+    background-color: rgb(255, 239, 215);
+    
+}
+#PRINT{
+    background-color: rgb(132, 215, 218);
+}
+
+
+body{
+      background-image: url("table_back.jpg");
+    background-size:cover;
+}
